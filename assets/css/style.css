@@ -93,9 +93,7 @@ h1, h2, h3 { font-family: var(--titulo); margin: 0; }
 .caso-cartao:hover .caso-ler { text-decoration: underline; }
 
 /* "What I did" e resultado nos cartões dos casos */
-.caso-rotulo { font-weight: 600; color: var(--ameixa); }
 .caso-resultado { flex: 0 0 12rem; display: flex; flex-direction: column; gap: .2rem; padding-left: 1.5rem; border-left: 2px solid var(--linha); }
-.caso-resultado .caso-rotulo { font-size: .8125rem; text-transform: uppercase; letter-spacing: .06em; color: var(--grafite); }
 .caso-valor { font-family: var(--titulo); font-weight: 800; font-size: 2.25rem; line-height: 1; letter-spacing: -0.03em; color: var(--papoila-texto); }
 .caso-legenda { font-size: .875rem; line-height: 1.4; color: var(--grafite); }
 
