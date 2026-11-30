@@ -90,7 +90,9 @@ O texto começa aqui. Usa ## para subtítulos, *itálico* e [links](https://exem
 2. Muda os campos do topo:
    - `title`, `resumo`, `cliente`, `tipo`, `year`
    - `ordem`: a posição na lista (1 aparece primeiro)
-   - `numeros`: os números do painel escuro dos Results
+   - `numeros`: os números do painel escuro dos Results (aparecem também no bloco "The result", no topo do caso)
+   - `destaque`: o número grande que aparece no cartão do caso, na Home e na página Work
+   - `fiz_lista`: os pontos do bloco "What I did", no topo do caso
 3. Escreve o texto por baixo. A linha `{% include numeros.html %}` mostra o painel com os números: deixa-a na secção Results.
 
 A Home mostra os 4 primeiros casos, pela `ordem`.
