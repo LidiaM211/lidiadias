@@ -21,6 +21,7 @@ numeros:
     legenda: "leads from LinkedIn lead gen forms"
   - valor: "20,000+"
     legenda: "followers for the firm’s LinkedIn newsletter on AI"
+sem_etiquetas: true
 imagem: ""
 link: ""
 ---
@@ -62,11 +63,3 @@ In six months:
 {% include numeros.html %}
 
 The firm went from being largely absent from the AI conversation in Portugal to having a visible voice and a steady source of leads.
-
-## Learnings
-
-**Building positioning in a competitive market.** Entering late against vocal competitors, I couldn’t win on volume. Building the messaging around the fears of each maturity stage gave the firm a sharper message rather than a louder one.
-
-**Working with senior stakeholders who have little time.** Doing the interviewing and drafting myself, and asking partners only to review, is what made producing about 20 pieces possible.
-
-Both transfer to any B2B company entering a crowded category with limited resources: build credibility first, then turn it into pipeline.
