@@ -93,7 +93,6 @@ h1, h2, h3 { font-family: var(--titulo); margin: 0; }
 .caso-cartao:hover .caso-ler { text-decoration: underline; }
 
 /* "What I did" e resultado nos cartões dos casos */
-.caso-fiz { display: block; margin-top: .625rem; font-size: .9375rem; line-height: 1.55; color: var(--grafite); max-width: 38rem; }
 .caso-rotulo { font-weight: 600; color: var(--ameixa); }
 .caso-resultado { flex: 0 0 12rem; display: flex; flex-direction: column; gap: .2rem; padding-left: 1.5rem; border-left: 2px solid var(--linha); }
 .caso-resultado .caso-rotulo { font-size: .8125rem; text-transform: uppercase; letter-spacing: .06em; color: var(--grafite); }
