@@ -88,7 +88,7 @@ h1, h2, h3 { font-family: var(--titulo); margin: 0; }
 .caso-cartao .ponto { flex: 0 0 14px; }
 .caso-texto { flex: 1 1 26rem; }
 .caso-meta { display: block; font-size: .875rem; font-weight: 600; color: var(--grafite); }
-.caso-titulo { display: block; margin-top: .25rem; font-family: var(--titulo); font-weight: 700; font-size: 1.5625rem; line-height: 1.2; letter-spacing: -0.01em; }
+.caso-titulo { display: block; font-family: var(--titulo); font-weight: 700; font-size: 1.5625rem; line-height: 1.2; letter-spacing: -0.01em; }
 .caso-ler { font-weight: 600; color: var(--papoila-texto); }
 .caso-cartao:hover .caso-ler { text-decoration: underline; }
 
