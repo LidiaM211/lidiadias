@@ -1,16 +1,16 @@
 ---
 title: "Launching a Big Four firm’s quarterly AI newsletter on my own initiative"
-resumo: "The newsletter reached 17,000 LinkedIn subscribers in its first week, before the firm had a defined AI offering."
+resumo: "The newsletter has grown to 20,000 LinkedIn subscribers since launching before the firm had a defined AI offering."
 cliente: "Portuguese member firm of a Big Four"
 tipo: "Newsletter"
 year: 2026
 ordem: 2
 destaque:
-  valor: "17,000"
-  legenda: "LinkedIn subscribers in the first week"
+  valor: "20,000"
+  legenda: "LinkedIn subscribers"
 numeros:
-  - valor: "17,000"
-    legenda: "LinkedIn subscribers in the first week, with no paid promotion"
+  - valor: "20,000"
+    legenda: "LinkedIn subscribers, with no paid promotion"
   - valor: "35%+"
     legenda: "email open rate, well above the industry benchmark"
 imagem: ""
@@ -43,7 +43,7 @@ The model worked from the first issue and has stayed consistent across the three
 
 {% include numeros.html %}
 
-**Internal proof of demand.** The newsletter showed leadership that the market was listening and willing to hear from the firm on AI, at a time when the firm was still deciding how to approach the space. The 17,000 subscribers built on the firm’s existing LinkedIn audience in Portugal.
+**Internal proof of demand.** The newsletter showed leadership that the market was listening and willing to hear from the firm on AI, at a time when the firm was still deciding how to approach the space. The 20,000 subscribers built on the firm’s existing LinkedIn audience in Portugal.
 
 ## Learnings
 
