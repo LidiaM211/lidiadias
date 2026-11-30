@@ -1,5 +1,5 @@
 ---
-title: "Cutting content approval from weeks to days"
+title: "AI content system creation"
 resumo: "A knowledge base in Claude Projects that cut the time from first draft to final approval from weeks to days."
 cliente: "Portuguese member firm of a Big Four"
 tipo: "AI content workflow"
