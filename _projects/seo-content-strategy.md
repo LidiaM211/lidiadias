@@ -1,10 +1,10 @@
 ---
-title: "Making a highly technical product rank in search"
+title: "Content strategy and topic clusters"
 resumo: "Four topic clusters that made a highly technical product rank in search and make sense to business buyers."
 cliente: "Identity verification startup"
 tipo: "SEO content strategy"
 year: "2022–2026"
-ordem: 5
+ordem: 4
 fiz: "Built four SEO topic clusters and wrote two articles a week to fill them."
 fiz_lista:
   - "Chose four topic clusters by search volume, product relevance and the questions personas were asking"

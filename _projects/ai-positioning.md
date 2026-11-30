@@ -1,5 +1,5 @@
 ---
-title: "Getting a late entrant into the AI conversation"
+title: "Positioning, buyer personas and content distribution"
 resumo: "Taking the Portuguese member firm of a Big Four from largely absent in the AI conversation to a visible voice and a steady source of leads, in six months."
 cliente: "Portuguese member firm of a Big Four"
 tipo: "Positioning and distribution"

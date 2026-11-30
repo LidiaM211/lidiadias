@@ -1,10 +1,10 @@
 ---
-title: "Making a startup sound like a trusted partner"
+title: "Messaging and verbal identity"
 resumo: "A new tone of voice, messaging framework and website for an identity verification startup that needed to look like a trusted partner."
 cliente: "Identity verification startup"
 tipo: "Rebrand and verbal identity"
 year: "2022–2026"
-ordem: 4
+ordem: 3
 fiz: "Wrote the new tone of voice, messaging and website copy, and kept the rebrand on track."
 fiz_lista:
   - "Created the tone of voice and messaging framework"

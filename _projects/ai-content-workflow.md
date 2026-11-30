@@ -4,7 +4,7 @@ resumo: "A knowledge base in Claude Projects that cut the time from first draft 
 cliente: "Portuguese member firm of a Big Four"
 tipo: "AI content workflow"
 year: 2026
-ordem: 3
+ordem: 5
 fiz: "Built a Claude Projects knowledge base that drafts on brand and checks compliance before review."
 fiz_lista:
   - "Put the brand guidelines, compliance rules, personas and positioning in one Claude project"

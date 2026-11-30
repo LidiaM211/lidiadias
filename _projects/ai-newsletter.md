@@ -1,5 +1,5 @@
 ---
-title: "Launching an AI newsletter before there was anything to sell"
+title: "Quarterly newsletter launch"
 resumo: "The newsletter has grown to 20,000 LinkedIn subscribers since launching before the firm had a defined AI offering."
 cliente: "Portuguese member firm of a Big Four"
 tipo: "Newsletter"
