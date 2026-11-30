@@ -53,7 +53,3 @@ I built the content strategy around topic clusters, both to build search authori
 ## Results
 
 {% include numeros.html %}
-
-## Learnings
-
-This project strengthened my ability to turn technical topics into accessible content. Explaining concepts like liveness detection and anti-spoofing in a way that was accurate for experts and clear for business buyers is what made the content work, both in search and in sales conversations.

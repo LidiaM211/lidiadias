@@ -51,10 +51,3 @@ To define the new direction, I worked from conversations with the leadership tea
 {% include numeros.html %}
 
 **Market feedback:** leads and potential customers said the company’s brand communication felt more consistent and recognizable.
-
-## Learnings
-
-The rebrand strengthened two skills:
-
-- **Leading a cross-functional project**, keeping the designer, leadership and the website team in sync and making each person’s role and progress clear.
-- **Building a brand identity aligned with business goals.** The rebrand started from a commercial need, and every verbal identity decision was made to serve it.

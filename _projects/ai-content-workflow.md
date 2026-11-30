@@ -62,9 +62,3 @@ Now, whenever I create a piece of content, the workflow is:
 
 - **Fewer revision rounds with marketing compliance**, because issues are caught before formal review
 - **A more consistent voice across pieces**, because every draft starts from the same guidelines, positioning and personas
-
-## Learnings
-
-This project developed my skills in designing AI-assisted content workflows. It’s less about the tool itself than about the system around it: deciding what context the AI needs, where in the process it adds the most value, and where human judgment has to stay.
-
-This transfers directly to any content team under pressure to produce more without losing quality or consistency, especially in regulated or brand-sensitive environments where every piece goes through review.

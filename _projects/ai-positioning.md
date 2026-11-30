@@ -21,7 +21,6 @@ numeros:
     legenda: "leads from LinkedIn lead gen forms"
   - valor: "20,000+"
     legenda: "followers for the firm’s LinkedIn newsletter on AI"
-sem_etiquetas: true
 imagem: ""
 link: ""
 ---

@@ -50,7 +50,3 @@ The model worked from the first issue and has stayed consistent across the three
 {% include numeros.html %}
 
 **Internal proof of demand.** The newsletter showed leadership that the market was listening and willing to hear from the firm on AI, at a time when the firm was still deciding how to approach the space. The 20,000 subscribers built on the firm’s existing LinkedIn audience in Portugal.
-
-## Learnings
-
-The newsletter strengthened my confidence in taking initiative without a formal mandate. Instead of waiting for a go-to-market decision, I built a low-risk case for starting early, showing that the work would create value whatever the final offering turned out to be.
