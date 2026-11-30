@@ -20,6 +20,20 @@ layout: default
   {% if page.imagem and page.imagem != "" %}
   <figure class="wrap" style="margin-block: 0 3rem"><img src="{{ page.imagem | relative_url }}" alt="{{ page.title }}"></figure>
   {% endif %}
+  {% if page.fiz_lista or page.destaque %}
+  <section class="wrap caso-resumo" aria-label="At a glance">
+    {% if page.fiz_lista %}<div class="caso-resumo-fiz">
+      <h2>What I did</h2>
+      <ul>{% for x in page.fiz_lista %}<li>{{ x }}</li>{% endfor %}</ul>
+    </div>{% endif %}
+    {% if page.destaque %}<div class="caso-resumo-resultado">
+      <h2>The result</h2>
+      {% if page.numeros %}<dl>{% for x in page.numeros %}<div><dt class="valor">{{ x.valor }}</dt><dd class="legenda">{{ x.legenda }}</dd></div>{% endfor %}</dl>
+      {% else %}<p class="valor">{{ page.destaque.valor }}</p>
+      <p class="legenda">{{ page.destaque.legenda }}</p>{% endif %}
+    </div>{% endif %}
+  </section>
+  {% endif %}
   <div class="wrap">
     <div class="texto caso">{{ content }}</div>
     {% if page.link and page.link != "" %}<p style="margin-bottom: 4rem"><a class="btn" href="{{ page.link }}">See the published work</a></p>{% endif %}

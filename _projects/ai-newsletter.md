@@ -5,6 +5,12 @@ cliente: "Portuguese member firm of a Big Four"
 tipo: "Newsletter"
 year: 2026
 ordem: 2
+fiz: "Proposed and wrote a quarterly AI newsletter before the firm had anything to sell."
+fiz_lista:
+  - "Pitched the newsletter to my manager, with no formal mandate"
+  - "Adapted the global network's AI research for Portuguese business leaders"
+  - "Wrote every issue, including the Head of AI's editorial in his voice"
+  - "Published it on LinkedIn and sent it by email to the firm's database"
 destaque:
   valor: "20,000"
   legenda: "LinkedIn subscribers"

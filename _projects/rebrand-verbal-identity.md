@@ -5,6 +5,11 @@ cliente: "Identity verification startup"
 tipo: "Rebrand and verbal identity"
 year: "2022–2026"
 ordem: 4
+fiz: "Wrote the new tone of voice, messaging and website copy, and kept the rebrand on track."
+fiz_lista:
+  - "Created the tone of voice and messaging framework"
+  - "Defined the website navigation and wrote the copy"
+  - "Coordinated the designer, leadership and website team with a shared tracker and checkpoint calls"
 destaque:
   valor: "2min56s"
   legenda: "average engagement time on the new website"

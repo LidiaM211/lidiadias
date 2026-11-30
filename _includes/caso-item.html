@@ -4,7 +4,13 @@
     <span class="caso-texto">
       <span class="caso-meta">{{ include.p.cliente }} · {{ include.p.tipo }}</span>
       <span class="caso-titulo">{{ include.p.title }}</span>
+      {% if include.p.fiz %}<span class="caso-fiz"><span class="caso-rotulo">What I did:</span> {{ include.p.fiz }}</span>{% endif %}
     </span>
+    {% if include.p.destaque %}<span class="caso-resultado">
+      <span class="caso-rotulo">Result</span>
+      <span class="caso-valor">{{ include.p.destaque.valor }}</span>
+      <span class="caso-legenda">{{ include.p.destaque.legenda }}</span>
+    </span>{% endif %}
     <span class="caso-ler">Read the case</span>
   </a>
 </li>

@@ -5,6 +5,11 @@ cliente: "Portuguese member firm of a Big Four"
 tipo: "AI content workflow"
 year: 2026
 ordem: 3
+fiz: "Built a Claude Projects knowledge base that drafts on brand and checks compliance before review."
+fiz_lista:
+  - "Put the brand guidelines, compliance rules, personas and positioning in one Claude project"
+  - "Designed a four-step workflow: AI first draft, my edit, compliance check, approval"
+  - "Moved compliance checks before formal review, so fewer issues come back"
 destaque:
   valor: "Days"
   legenda: "from first draft to approval, down from 2–3 weeks"

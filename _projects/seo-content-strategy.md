@@ -5,6 +5,11 @@ cliente: "Identity verification startup"
 tipo: "SEO content strategy"
 year: "2022–2026"
 ordem: 5
+fiz: "Built four SEO topic clusters and wrote two articles a week to fill them."
+fiz_lista:
+  - "Chose four topic clusters by search volume, product relevance and the questions personas were asking"
+  - "Wrote two articles a week, checked with sales and product for accuracy"
+  - "Audited the content every quarter to update, merge or remove articles"
 destaque:
   valor: "2x"
   legenda: "website traffic in six months, with no paid support"

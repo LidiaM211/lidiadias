@@ -92,6 +92,14 @@ h1, h2, h3 { font-family: var(--titulo); margin: 0; }
 .caso-ler { font-weight: 600; color: var(--papoila-texto); }
 .caso-cartao:hover .caso-ler { text-decoration: underline; }
 
+/* "What I did" e resultado nos cartões dos casos */
+.caso-fiz { display: block; margin-top: .625rem; font-size: .9375rem; line-height: 1.55; color: var(--grafite); max-width: 38rem; }
+.caso-rotulo { font-weight: 600; color: var(--ameixa); }
+.caso-resultado { flex: 0 0 12rem; display: flex; flex-direction: column; gap: .2rem; padding-left: 1.5rem; border-left: 2px solid var(--linha); }
+.caso-resultado .caso-rotulo { font-size: .8125rem; text-transform: uppercase; letter-spacing: .06em; color: var(--grafite); }
+.caso-valor { font-family: var(--titulo); font-weight: 800; font-size: 2.25rem; line-height: 1; letter-spacing: -0.03em; color: var(--papoila-texto); }
+.caso-legenda { font-size: .875rem; line-height: 1.4; color: var(--grafite); }
+
 /* Bolinhas de cor (rodam pela paleta) */
 .ponto { display: inline-block; width: 14px; height: 14px; border-radius: 50%; background: var(--choque); }
 li:nth-child(4n+2) > a .ponto { background: var(--tangerina); }
@@ -131,7 +139,7 @@ li:nth-child(4n+4) > a .ponto { background: var(--papoila); }
 .texto strong { font-weight: 600; }
 
 /* ── Página de caso ── */
-.caso-topo { padding-block: 3.5rem 4.5rem; margin-bottom: 4.5rem; }
+.caso-topo { padding-block: 3.5rem 4.5rem; margin-bottom: 3rem; }
 .caso-topo .voltar { color: var(--ameixa); }
 .etiquetas { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1.5rem; }
 .etiqueta { font-size: .875rem; font-weight: 600; padding: .3rem .9rem; border-radius: 999px; background: #fff; }
@@ -149,6 +157,20 @@ li:nth-child(4n+4) > a .ponto { background: var(--papoila); }
 .numero { display: flex; flex-direction: column; gap: .35rem; }
 .valor { font-family: var(--titulo); font-weight: 800; font-size: clamp(2.25rem, 4vw, 3rem); line-height: 1; letter-spacing: -0.03em; color: var(--ouro); }
 .legenda { font-size: .9375rem; line-height: 1.45; color: rgba(255, 249, 244, .78); }
+
+/* Resumo no topo de cada caso: o que fiz + resultado */
+.caso-resumo { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 1rem; margin-bottom: 4.5rem; }
+.caso-resumo h2 { font-family: var(--corpo); font-size: .8125rem; font-weight: 600; text-transform: uppercase; letter-spacing: .06em; margin-bottom: .875rem; }
+.caso-resumo-fiz { background: var(--pessego); border-radius: 20px; padding: 1.75rem; }
+.caso-resumo-fiz ul { list-style: none; margin: 0; padding: 0; display: grid; gap: .6rem; }
+.caso-resumo-fiz li { position: relative; padding-left: 1.5rem; line-height: 1.55; }
+.caso-resumo-fiz li::before { content: ""; position: absolute; left: 0; top: .55em; width: .625rem; height: .625rem; border-radius: 50%; background: var(--choque); }
+.caso-resumo-resultado { background: var(--ameixa); color: var(--creme); border-radius: 20px; padding: 1.75rem; display: flex; flex-direction: column; }
+.caso-resumo-resultado h2 { color: rgba(255, 249, 244, .78); }
+.caso-resumo-resultado dl { margin: 0; display: grid; gap: 1.25rem; }
+.caso-resumo-resultado dd { margin: .35rem 0 0; }
+.caso-resumo-resultado .valor { font-size: clamp(2.25rem, 4vw, 2.75rem); }
+.caso-resumo-resultado .legenda { font-size: .9375rem; }
 
 .caso-seguinte { padding-block: 4rem 5rem; }
 .caso-seguinte-rotulo { font-weight: 600; color: var(--grafite); margin-bottom: 1rem; }
@@ -211,6 +233,9 @@ li:nth-child(4n+4) > a .ponto { background: var(--papoila); }
   .seccao { padding-block: 4rem 4.5rem; }
   .caso-cartao { padding: 1.5rem; gap: .75rem 1rem; }
   .caso-titulo { font-size: 1.3125rem; }
+  .caso-resultado { flex: 1 1 100%; padding: 1rem 0 0; border-left: 0; border-top: 2px solid var(--linha); }
+  .caso-resumo { grid-template-columns: minmax(0, 1fr); margin-bottom: 3rem; }
+  .caso-resumo-fiz, .caso-resumo-resultado { padding: 1.5rem; }
   .percurso li { grid-template-columns: minmax(0, 1fr); }
   .crencas { grid-template-columns: minmax(0, 1fr); }
   .percurso-datas { padding: 0 0 .25rem 2rem; border-left: 2px solid var(--linha); }

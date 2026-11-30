@@ -5,6 +5,12 @@ cliente: "Portuguese member firm of a Big Four"
 tipo: "Positioning and distribution"
 year: 2026
 ordem: 1
+fiz: "Built the personas, messaging and paid LinkedIn distribution for a late entrant in AI."
+fiz_lista:
+  - "Defined three buyer personas by AI maturity, from partner interviews and market research"
+  - "Built the messaging around each persona's main fear"
+  - "Produced around 20 pieces, writing on the partners' behalf so they only had to review"
+  - "Ran paid LinkedIn campaigns with the digital agency and tracked KPIs across channels"
 destaque:
   valor: "300K+"
   legenda: "impressions in six months"
