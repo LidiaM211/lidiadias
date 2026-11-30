@@ -1,11 +1,11 @@
 ---
-title: "Launching a Big Four firm’s quarterly AI newsletter on my own initiative"
+title: "Launching an AI newsletter before there was anything to sell"
 resumo: "The newsletter has grown to 20,000 LinkedIn subscribers since launching before the firm had a defined AI offering."
 cliente: "Portuguese member firm of a Big Four"
 tipo: "Newsletter"
 year: 2026
 ordem: 2
-fiz: "Proposed and wrote a quarterly AI newsletter before the firm had anything to sell."
+fiz: "Pitched a quarterly AI newsletter with no formal mandate, then wrote every issue."
 fiz_lista:
   - "Pitched the newsletter to my manager, with no formal mandate"
   - "Adapted the global network's AI research for Portuguese business leaders"

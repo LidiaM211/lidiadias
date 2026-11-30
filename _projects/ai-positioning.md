@@ -1,11 +1,11 @@
 ---
-title: "Positioning, buyer personas and paid distribution for a Big Four firm’s AI offering"
+title: "Getting a late entrant into the AI conversation"
 resumo: "Taking the Portuguese member firm of a Big Four from largely absent in the AI conversation to a visible voice and a steady source of leads, in six months."
 cliente: "Portuguese member firm of a Big Four"
 tipo: "Positioning and distribution"
 year: 2026
 ordem: 1
-fiz: "Built the personas, messaging and paid LinkedIn distribution for a late entrant in AI."
+fiz: "Built the buyer personas and messaging, and ran paid LinkedIn distribution."
 fiz_lista:
   - "Defined three buyer personas by AI maturity, from partner interviews and market research"
   - "Built the messaging around each persona's main fear"

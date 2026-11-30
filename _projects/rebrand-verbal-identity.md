@@ -1,5 +1,5 @@
 ---
-title: "Leading the verbal identity and coordination of an identity verification startup’s rebrand"
+title: "Making a startup sound like a trusted partner"
 resumo: "A new tone of voice, messaging framework and website for an identity verification startup that needed to look like a trusted partner."
 cliente: "Identity verification startup"
 tipo: "Rebrand and verbal identity"
