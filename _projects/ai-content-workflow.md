@@ -11,8 +11,8 @@ fiz_lista:
   - "Designed a four-step workflow: AI first draft, my edit, compliance check, approval"
   - "Moved compliance checks before formal review, so fewer issues come back"
 destaque:
-  valor: "Days"
-  legenda: "from first draft to approval, down from 2–3 weeks"
+  valor: "1"
+  legenda: "AI system to streamline content creation and review"
 numeros:
   - valor: "2–3 weeks"
     legenda: "from first draft to final approval, before"
