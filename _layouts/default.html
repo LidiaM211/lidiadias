@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}</title>
-  {% assign descricao = page.resumo | default: page.excerpt | strip_html | strip | truncate: 160 | default: site.description %}
+  <title>{% if page.title %}{{ page.title | strip_html | escape }} | Lídia Dias{% else %}Lídia Dias | B2B content strategy for tech brands{% endif %}</title>
+  {% assign descricao = page.description | default: page.resumo | default: page.excerpt | strip_html | strip | truncate: 160 | default: site.description | escape %}
   <meta name="description" content="{{ descricao }}">
   <link rel="canonical" href="{{ page.url | absolute_url }}">
 
@@ -31,6 +31,7 @@
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
 </head>
 <body>
+  <a class="saltar" href="#conteudo">Skip to content</a>
   {% assign p = page.url %}
   <div class="{{ page.topo_classe }}">
     <header class="topo wrap">
@@ -44,7 +45,7 @@
     </header>
   </div>
 
-  <main>
+  <main id="conteudo" tabindex="-1">
     {{ content }}
   </main>
 
