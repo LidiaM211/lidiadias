@@ -1,16 +1,16 @@
 ---
 title: "Posicionamento, personas e distribuição de conteúdo"
-resumo: "Levar a firma portuguesa de uma Big Four de quase ausente da conversa sobre IA a uma voz visível e a uma fonte regular de potenciais clientes, em seis meses."
+resumo: "Em seis meses, a firma portuguesa de uma Big Four deixou de estar ausente da conversa sobre IA e passou a ter uma voz visível e potenciais clientes a chegar com regularidade."
 cliente: "Firma portuguesa de uma Big Four"
 tipo: "Posicionamento e distribuição"
 year: 2026
 ordem: 1
 fiz: "Criei as personas e as mensagens, e geri a distribuição paga no LinkedIn."
 fiz_lista:
-  - "Defini três personas por maturidade em IA, a partir de entrevistas aos sócios e de estudos de mercado"
-  - "Construí as mensagens à volta do principal receio de cada persona"
-  - "Produzi cerca de 20 peças, escritas em nome dos sócios para que só tivessem de as rever"
-  - "Geri campanhas pagas no LinkedIn com a agência digital e acompanhei os indicadores em todos os canais"
+  - "Defini três personas segundo a maturidade em IA, com base em entrevistas aos sócios e em estudos de mercado"
+  - "Construí as mensagens a partir do maior receio de cada persona"
+  - "Escrevi cerca de 20 peças em nome dos sócios, que só tinham de rever"
+  - "Geri as campanhas pagas no LinkedIn com a agência digital e acompanhei os resultados de todos os canais"
 destaque:
   valor: "300 mil+"
   legenda: "impressões em seis meses"
@@ -18,42 +18,42 @@ numeros:
   - valor: "300 mil+"
     legenda: "impressões em todos os canais"
   - valor: "100+"
-    legenda: "contactos de potenciais clientes através dos formulários do LinkedIn"
+    legenda: "contactos de potenciais clientes recolhidos no LinkedIn"
   - valor: "20 000+"
-    legenda: "subscritores da newsletter da firma sobre IA no LinkedIn"
+    legenda: "subscritores da newsletter sobre IA no LinkedIn"
 imagem: ""
 link: ""
 ---
 
-## Contexto
+## Ponto de partida
 
-Quando entrei na firma portuguesa de uma Big Four, em janeiro de 2026, a firma não tinha uma oferta de IA definida e tinha dito pouco sobre o tema em ano e meio. A liderança estava preocupada por estar a ficar para trás.
+Entrei na firma portuguesa de uma Big Four em janeiro de 2026. A firma ainda não tinha uma oferta de IA definida e, em ano e meio, quase não tinha falado do tema. A liderança tinha medo de estar a ficar para trás.
 
-O objetivo final era gerar negócio, mas primeiro os potenciais clientes tinham de ver a firma como uma opção credível para os seus projetos de IA. Fiquei responsável pela pesquisa de público, pelas mensagens, pelo conteúdo e pela distribuição, a trabalhar de perto com o Head of AI e com a minha chefia direta.
+O objetivo final era gerar negócio, mas antes disso os potenciais clientes tinham de olhar para a firma como uma opção credível para os seus projetos de IA. Fiquei com a pesquisa de público, as mensagens, o conteúdo e a distribuição, em contacto direto com o Head of AI e com a minha chefia.
 
 ## O desafio
 
-As outras Big Four já falavam muito de IA e estavam a posicionar-se como líderes. Entrávamos tarde, sem uma oferta definida e com limitações importantes:
+As outras Big Four já falavam muito de IA e estavam a ocupar o lugar de referência. Nós chegávamos tarde, sem oferta definida e com várias limitações:
 
-- **Aprovações exigentes de marca e de conformidade**
-- **Pouca disponibilidade dos sócios**, apesar de a experiência deles ser essencial para a credibilidade
-- **Recursos globais** que não foram pensados para o mercado português
-- **Um orçamento limitado** contra concorrentes que tinham partido mais cedo
+- **Aprovações de marca e de conformidade muito exigentes**
+- **Sócios com pouco tempo**, apesar de serem eles a dar credibilidade ao discurso
+- **Materiais globais** que não tinham sido pensados para o mercado português
+- **Pouco orçamento**, contra concorrentes que já levavam avanço
 
 ## Estratégia
 
-1. **Primeiro o posicionamento, depois o negócio.** Construir credibilidade antes de gastar orçamento com públicos que ainda não nos conheciam.
-2. **Personas por maturidade em IA**, a partir de entrevistas aos sócios, estudos da Ipsos e pesquisa de mercado: grandes empresas de setores regulados, médias empresas industriais e médias empresas de tecnologia, media e telecomunicações.
-3. **Uma dor dominante por fase.** Mensagens construídas à volta do principal receio de cada persona, para se destacarem no meio de tanta comunicação genérica sobre IA.
-4. **Um papel claro para cada canal.** O LinkedIn para chegar a mais pessoas, o email para manter a relação e o site para as duas coisas. A maior parte do orçamento foi para o LinkedIn pago.
+1. **Primeiro credibilidade, depois negócio.** Antes de investir em públicos que ainda não nos conheciam, era preciso que nos levassem a sério.
+2. **Personas segundo a maturidade em IA.** Com base em entrevistas aos sócios, estudos da Ipsos e pesquisa de mercado, defini três: grandes empresas de setores regulados, médias empresas industriais e médias empresas de tecnologia, media e telecomunicações.
+3. **Um receio principal por persona.** Cada mensagem partia daquilo que mais preocupava cada público, para não soar igual a toda a gente que fala de IA.
+4. **Cada canal com a sua função.** O LinkedIn para chegar a mais pessoas, o email para manter a relação e o site para as duas coisas. A maior parte do orçamento foi para campanhas pagas no LinkedIn.
 
-## Execução
+## O que fiz
 
-**Conteúdo.** Cerca de 20 peças entre a newsletter, o site e o LinkedIn, a adaptar a pesquisa da rede global para Portugal, com contexto local e a perspetiva dos sócios.
+**Conteúdo.** Cerca de 20 peças entre newsletter, site e LinkedIn. Peguei na pesquisa da rede global e adaptei-a a Portugal, com contexto local e a opinião dos sócios.
 
-**Trabalho com os sócios.** Os sócios tinham muito pouco tempo, por isso entrevistei-os, escrevi em nome deles e pedi-lhes apenas que revissem. Isto também ajudou o conteúdo a passar mais depressa pelas aprovações de marca e de conformidade.
+**Trabalho com os sócios.** Como tinham pouquíssimo tempo, entrevistei-os, escrevi os textos em nome deles e pedi-lhes só que revissem. Assim, o conteúdo também passava mais depressa pelas aprovações.
 
-**Distribuição paga.** Com a agência digital, geri campanhas no LinkedIn segmentadas por dimensão de empresa: publicações patrocinadas, anúncios de documento e formulários de recolha de contactos. Acompanhei os indicadores de todos os canais para afinar temas, formatos e distribuição.
+**Distribuição paga.** Com a agência digital, lancei campanhas no LinkedIn segmentadas por dimensão de empresa: publicações patrocinadas, anúncios com documentos e formulários para recolher contactos. Fui acompanhando os resultados de todos os canais para ajustar temas, formatos e distribuição.
 
 ## Resultados
 
@@ -61,4 +61,4 @@ Em seis meses:
 
 {% include numeros.html %}
 
-A firma passou de quase ausente da conversa sobre IA em Portugal a ter uma voz visível e uma fonte regular de potenciais clientes.
+A firma passou de quase invisível na conversa sobre IA em Portugal a ter uma voz reconhecida e potenciais clientes a chegar com regularidade.

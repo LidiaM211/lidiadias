@@ -4,14 +4,14 @@
 
 # Abertura (cada linha é um parágrafo)
 abertura:
-  - "Em miúda, queria ser escritora. Tinha tudo planeado: um café acolhedor em Paris, um café sem açúcar bebido de forma muito dramática e páginas e páginas de palavras profundas e melancólicas. Acabei por ser escritora na mesma, mas com menos melancolia e muito mais tecnologia."
-  - "O café, esse, continuo a bebê-lo sem açúcar."
+  - "Em miúda, queria ser escritora. Tinha tudo planeado: um café acolhedor em Paris, uma bica bebida com muito dramatismo e páginas e páginas de frases profundas e melancólicas. Acabei mesmo por ser escritora, mas com menos melancolia e muito mais tecnologia."
+  - "O dramatismo com o café, esse, ficou."
 
 # Percurso profissional (os cargos ficam em inglês, como no LinkedIn)
 percurso:
   - datas: "2026 – atualidade"
     empresa: "KPMG Portugal"
-    cargo: "Marketing Manager para as ofertas de tecnologia e IA"
+    cargo: "Marketing Manager, tecnologia e IA"
 
   - datas: "2022 – 2026"
     empresa: "Youverse"
@@ -33,23 +33,23 @@ percurso:
     empresa: "Avon Cosméticos"
     cargo: "Copywriter"
 
-# Aquilo em que acredito
+# No que acredito
 crencas:
-  - titulo: "O conteúdo pode gerar negócio, não só notoriedade."
-    texto: "Uma empresa B2B que trata o conteúdo apenas como um exercício de marca está a deixar oportunidades de venda em cima da mesa."
+  - titulo: "O conteúdo também vende."
+    texto: "Uma empresa B2B que vê o conteúdo só como um exercício de marca está a deixar negócio em cima da mesa."
   - titulo: "B2B não tem de ser aborrecido."
-    texto: "Um produto sério pode ser explicado de forma descontraída e humana, sem perder a substância."
-  - titulo: "É preciso falar como as pessoas falam."
-    texto: "A maioria dos profissionais de marketing B2B anda tão imersa no próprio produto e no próprio jargão que se esqueceu de falar como uma pessoa."
-  - titulo: "A IA vai mudar o que é este trabalho."
-    texto: "Quem escreve vai ter de pensar como estratega e olhar para o conteúdo como um sistema completo."
+    texto: "Um produto sério pode ser explicado de forma descontraída e humana, sem perder substância."
+  - titulo: "Fala como o teu cliente fala."
+    texto: "No marketing B2B, andamos tão agarrados ao produto e ao jargão que nos esquecemos de falar como pessoas."
+  - titulo: "A IA vai mudar este trabalho."
+    texto: "Quem escreve vai ter de pensar como estratega e olhar para o conteúdo como um todo, e não peça a peça."
 
 # Competências
 competencias:
   - area: "Estratégia"
     lista: ["Estratégia de conteúdo", "Posicionamento de marca", "Identidade verbal", "SEO, AEO e GEO", "Distribuição"]
   - area: "Escrita"
-    lista: ["Redação publicitária", "Artigos de opinião especializada", "Escrita em nome de terceiros", "Localização de conteúdo"]
+    lista: ["Redação publicitária", "Artigos de opinião", "Escrita na voz de outras pessoas", "Adaptação de conteúdo a cada mercado"]
   - area: "Ferramentas"
     lista: ["Claude", "ChatGPT", "Copilot", "Perplexity", "Notion", "Semrush", "Ubersuggest", "Mangools", "Gamma", "Canva"]
   - area: "Línguas"
