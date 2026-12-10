@@ -1,0 +1,68 @@
+# Conteúdo da página Sobre mim, em português (a versão em inglês está em cv.yml).
+# Para mudar um texto, edita o que está entre aspas.
+# Para acrescentar um item a uma lista, copia um bloco que começa por "-" e mantém o alinhamento.
+
+# Abertura (cada linha é um parágrafo)
+abertura:
+  - "Em miúda, queria ser escritora. Tinha tudo planeado: um café acolhedor em Paris, um café sem açúcar bebido de forma muito dramática e páginas e páginas de palavras profundas e melancólicas. Acabei por ser escritora na mesma, mas com menos melancolia e muito mais tecnologia."
+  - "O café, esse, continuo a bebê-lo sem açúcar."
+
+# Percurso profissional (os cargos ficam em inglês, como no LinkedIn)
+percurso:
+  - datas: "2026 – atualidade"
+    empresa: "KPMG Portugal"
+    cargo: "Marketing Manager para as ofertas de tecnologia e IA"
+
+  - datas: "2022 – 2026"
+    empresa: "Youverse"
+    cargo: "Marketing & Communications Manager"
+
+  - datas: "2022 – atualidade"
+    empresa: "Freelance"
+    cargo: "Content Writer"
+
+  - datas: "2021 – 2022"
+    empresa: "Talkdesk"
+    cargo: "Marketing Content Writer"
+
+  - datas: "2018 – 2021"
+    empresa: "Novabase Financial Services"
+    cargo: "Copywriter"
+
+  - datas: "2011 – 2018"
+    empresa: "Avon Cosméticos"
+    cargo: "Copywriter"
+
+# Aquilo em que acredito
+crencas:
+  - titulo: "O conteúdo pode gerar negócio, não só notoriedade."
+    texto: "Uma empresa B2B que trata o conteúdo apenas como um exercício de marca está a deixar oportunidades de venda em cima da mesa."
+  - titulo: "B2B não tem de ser aborrecido."
+    texto: "Um produto sério pode ser explicado de forma descontraída e humana, sem perder a substância."
+  - titulo: "É preciso falar como as pessoas falam."
+    texto: "A maioria dos profissionais de marketing B2B anda tão imersa no próprio produto e no próprio jargão que se esqueceu de falar como uma pessoa."
+  - titulo: "A IA vai mudar o que é este trabalho."
+    texto: "Quem escreve vai ter de pensar como estratega e olhar para o conteúdo como um sistema completo."
+
+# Competências
+competencias:
+  - area: "Estratégia"
+    lista: ["Estratégia de conteúdo", "Posicionamento de marca", "Identidade verbal", "SEO, AEO e GEO", "Distribuição"]
+  - area: "Escrita"
+    lista: ["Redação publicitária", "Artigos de opinião especializada", "Escrita em nome de terceiros", "Localização de conteúdo"]
+  - area: "Ferramentas"
+    lista: ["Claude", "ChatGPT", "Copilot", "Perplexity", "Notion", "Semrush", "Ubersuggest", "Mangools", "Gamma", "Canva"]
+  - area: "Línguas"
+    lista: ["Inglês", "Português"]
+
+# Recomendações (ficam no original, em inglês, porque são palavras de outras pessoas)
+recomendacoes:
+  - texto: "She was able to turn complex challenges into clear priorities and keep the team focused and motivated to deliver practical results. I’d recommend her without hesitation."
+    nome: "Francisca Miranda"
+    cargo: "Growth Marketing Specialist, Youverse"
+  - texto: "She makes sure work is well organised, responsibilities are fairly distributed, and everyone has the support they need to move forward. A true five-star colleague."
+    nome: "Sara Mota"
+    cargo: "UX/UI and Communication Designer"
+  - texto: "Lídia stands out for her professionalism, strong sense of responsibility, and ability to execute. She is a hands-on, collaborative professional."
+    nome: "Patrícia Andreia Santos"
+    cargo: "Senior HR Strategy & Transformation"

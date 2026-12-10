@@ -21,9 +21,17 @@ collections:
   projects:
     output: true
     permalink: /portfolio/:name/
+  projetos:
+    output: true
+    permalink: /pt/portfolio/:name/
 defaults:
   - scope: { path: "", type: posts }
-    values: { layout: post }
+    values: { layout: post, sem_traducao: true }
   - scope: { path: "", type: projects }
     values: { layout: project, topo_classe: faixa-amarela }
+  # Versão em português: páginas na pasta pt/ e casos na pasta _projetos/
+  - scope: { path: "pt" }
+    values: { lang: pt }
+  - scope: { path: "", type: projetos }
+    values: { layout: project, topo_classe: faixa-amarela, lang: pt }
 exclude: [README.md, LEIA-ME.md]

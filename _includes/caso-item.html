@@ -8,6 +8,6 @@
       <span class="caso-valor">{{ include.p.destaque.valor }}</span>
       <span class="caso-legenda">{{ include.p.destaque.legenda }}</span>
     </span>{% endif %}
-    <span class="caso-ler">Read the case</span>
+    {% assign lingua_caso = page.lang | default: site.lang %}<span class="caso-ler">{{ site.data.i18n[lingua_caso].ler_caso }}</span>
   </a>
 </li>

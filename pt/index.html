@@ -1,0 +1,39 @@
+---
+layout: default
+permalink: /pt/
+description: "Lídia Dias é estratega de conteúdo B2B e ajuda marcas de tecnologia a soar menos a chatbot e mais a alguém que vale a pena ouvir."
+---
+{% assign t = site.data.i18n.pt %}
+<section class="abertura wrap">
+  <h1>{{ t.frase }}</h1>
+  <p class="subtitulo">{{ t.bio }}</p>
+  <div class="botoes">
+    <a class="btn btn-principal" href="{{ t.url_trabalho | relative_url }}">{{ t.ver_trabalho }}</a>
+    <a class="btn" href="{{ '/blog/' | relative_url }}" hreflang="en">{{ t.ler_blog }}</a>
+  </div>
+</section>
+
+<div class="faixa-amarela">
+  <section class="seccao wrap">
+    <div class="seccao-cabeca">
+      <h2>{{ t.trabalho_escolhido }}</h2>
+      <a href="{{ t.url_trabalho | relative_url }}">{{ t.ver_todo_trabalho }}</a>
+    </div>
+    <p class="seccao-intro">{{ t.trabalho_intro }}</p>
+    <ol class="casos">
+      {% assign projetos = site.projetos | sort: "ordem" %}
+      {% for p in projetos limit: 4 %}{% include caso-item.html p=p %}{% endfor %}
+    </ol>
+  </section>
+</div>
+
+<section class="seccao wrap">
+  <div class="seccao-cabeca">
+    <h2>{{ t.do_blog }}</h2>
+    <a href="{{ '/blog/' | relative_url }}" hreflang="en">{{ t.ler_artigos }}</a>
+  </div>
+  <p class="seccao-intro">{{ t.blog_nota }}</p>
+  <ol class="posts" lang="en">
+    {% for post in site.posts limit: 3 %}{% include post-item.html post=post %}{% endfor %}
+  </ol>
+</section>

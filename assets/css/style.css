@@ -58,6 +58,13 @@ h1, h2, h3 { font-family: var(--titulo); margin: 0; }
 .faixa-amarela .topo nav a { color: #4A2E3C; }
 .faixa-amarela .topo nav a:hover, .faixa-amarela a:hover { color: var(--ameixa); }
 .topo nav a[aria-current="page"] { color: var(--ameixa); text-decoration: underline; text-decoration-color: var(--papoila); text-decoration-thickness: 2px; }
+/* Seletor de idioma EN | PT */
+.topo-direita { display: flex; flex-wrap: wrap; align-items: center; gap: 0 1.5rem; }
+.idiomas { display: flex; align-items: center; gap: .35rem; margin: 0; font-size: .875rem; font-weight: 600; color: var(--grafite); }
+.idiomas a { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; min-width: 44px; color: var(--grafite); text-decoration: none; }
+.idiomas a:hover { color: var(--ameixa); text-decoration: underline; }
+.idioma-atual { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; min-width: 44px; color: var(--ameixa); }
+.faixa-amarela .idiomas, .faixa-amarela .idiomas a { color: #4A2E3C; }
 
 /* ── Botões ── */
 .botoes { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 2.5rem; }

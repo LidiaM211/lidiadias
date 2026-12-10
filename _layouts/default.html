@@ -1,12 +1,19 @@
+{% assign lang = page.lang | default: site.lang %}{% assign t = site.data.i18n[lang] %}
+{% comment %} Endereço da mesma página na outra língua. Páginas só em inglês (blog) apontam para a página inicial em português. {% endcomment %}
+{% if page.sem_traducao %}{% assign alt = '/pt/' %}{% elsif lang == 'pt' %}{% assign alt = page.url | remove_first: '/pt' %}{% else %}{% assign alt = '/pt' | append: page.url %}{% endif %}
 <!DOCTYPE html>
-<html lang="{{ site.lang }}">
+<html lang="{{ t.html_lang }}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{% if page.title %}{{ page.title | strip_html | escape }} | Lídia Dias{% else %}Lídia Dias | B2B content strategy for tech brands{% endif %}</title>
-  {% assign descricao = page.description | default: page.resumo | default: page.excerpt | strip_html | strip | truncate: 160 | default: site.description | escape %}
+  <title>{% if page.title %}{{ page.title | strip_html | escape }} | Lídia Dias{% else %}Lídia Dias | {{ t.titulo_site }}{% endif %}</title>
+  {% assign descricao = page.description | default: page.resumo | default: page.excerpt | strip_html | strip | truncate: 160 | default: t.descricao_site | escape %}
   <meta name="description" content="{{ descricao }}">
   <link rel="canonical" href="{{ page.url | absolute_url }}">
+  {% unless page.sem_traducao %}{% if lang == 'pt' %}{% assign url_en = alt %}{% assign url_pt = page.url %}{% else %}{% assign url_en = page.url %}{% assign url_pt = alt %}{% endif %}
+  <link rel="alternate" hreflang="en" href="{{ url_en | absolute_url }}">
+  <link rel="alternate" hreflang="pt-PT" href="{{ url_pt | absolute_url }}">
+  <link rel="alternate" hreflang="x-default" href="{{ url_en | absolute_url }}">{% endunless %}
 
   <!-- Ícone do separador -->
   <link rel="icon" href="{{ '/favicon.ico' | relative_url }}" sizes="48x48">
@@ -16,14 +23,15 @@
 
   <!-- Pré-visualização ao partilhar o link (LinkedIn, WhatsApp, X, etc.) -->
   <meta property="og:site_name" content="Lídia Dias">
+  <meta property="og:locale" content="{% if lang == 'pt' %}pt_PT{% else %}en_US{% endif %}">
   <meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
-  <meta property="og:title" content="{% if page.title %}{{ page.title | escape }}{% else %}Lídia Dias | B2B content strategy for tech brands{% endif %}">
+  <meta property="og:title" content="{% if page.title %}{{ page.title | escape }}{% else %}Lídia Dias | {{ t.titulo_site }}{% endif %}">
   <meta property="og:description" content="{{ descricao }}">
   <meta property="og:url" content="{{ page.url | absolute_url }}">
   <meta property="og:image" content="{{ page.imagem | default: '/assets/og-image.png' | absolute_url }}">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Lídia Dias: If it’s complicated, I’ll make it clear.">
+  <meta property="og:image:alt" content="Lídia Dias: {{ t.frase }}">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -31,17 +39,23 @@
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
 </head>
 <body>
-  <a class="saltar" href="#conteudo">Skip to content</a>
+  <a class="saltar" href="#conteudo">{{ t.saltar }}</a>
   {% assign p = page.url %}
   <div class="{{ page.topo_classe }}">
     <header class="topo wrap">
-      <a class="assinatura" href="{{ '/' | relative_url }}">{{ site.title }}</a>
-      <nav aria-label="Main">
-        <a href="{{ '/blog/' | relative_url }}"{% if p contains '/blog' %} aria-current="page"{% endif %}>Blog</a>
-        <a href="{{ '/portfolio/' | relative_url }}"{% if p contains '/portfolio' %} aria-current="page"{% endif %}>Work</a>
-        <a href="{{ '/about/' | relative_url }}"{% if p contains '/about' %} aria-current="page"{% endif %}>About Me</a>
-        <a href="mailto:{{ site.email }}">Contact</a>
-      </nav>
+      <a class="assinatura" href="{{ t.inicio | relative_url }}">{{ site.title }}</a>
+      <div class="topo-direita">
+        <nav aria-label="{{ t.nav_principal }}">
+          <a href="{{ '/blog/' | relative_url }}"{% if p contains '/blog' %} aria-current="page"{% endif %}>{{ t.nav_blog }}</a>
+          <a href="{{ t.url_trabalho | relative_url }}"{% if p contains '/portfolio' %} aria-current="page"{% endif %}>{{ t.nav_trabalho }}</a>
+          <a href="{{ t.url_sobre | relative_url }}"{% if p contains '/about' %} aria-current="page"{% endif %}>{{ t.nav_sobre }}</a>
+          <a href="mailto:{{ site.email }}">{{ t.nav_contacto }}</a>
+        </nav>
+        <p class="idiomas" aria-label="{{ t.idioma }}">
+          {% if lang == 'pt' %}<a href="{{ alt | relative_url }}" lang="en" hreflang="en">EN</a><span aria-hidden="true">|</span><span class="idioma-atual" lang="pt-PT">PT</span>
+          {% else %}<span class="idioma-atual" lang="en">EN</span><span aria-hidden="true">|</span><a href="{{ alt | relative_url }}" lang="pt-PT" hreflang="pt-PT">PT</a>{% endif %}
+        </p>
+      </div>
     </header>
   </div>
 
@@ -52,10 +66,10 @@
   <footer class="rodape">
     <div class="rodape-faixa"></div>
     <div class="rodape-corpo wrap">
-      <p class="convite">Got a product that’s hard to explain?<br>Let’s make it clear.</p>
+      <p class="convite">{{ t.convite }}</p>
       <a class="rodape-email" href="mailto:{{ site.email }}">{{ site.email }}</a>
-      {% if site.linkedin != "" %}<p class="rodape-links"><a href="{{ site.linkedin }}">Connect on LinkedIn</a></p>{% endif %}
-      <p class="copyright">© {{ 'now' | date: '%Y' }} Lídia Dias. All rights reserved.</p>
+      {% if site.linkedin != "" %}<p class="rodape-links"><a href="{{ site.linkedin }}">{{ t.linkedin }}</a></p>{% endif %}
+      <p class="copyright">© {{ 'now' | date: '%Y' }} Lídia Dias. {{ t.direitos }}</p>
     </div>
   </footer>
 </body>

@@ -1,13 +1,14 @@
 ---
 layout: default
 ---
-{% assign casos = site.projects | sort: "ordem" %}
+{% assign lang = page.lang | default: site.lang %}{% assign t = site.data.i18n[lang] %}
+{% if lang == "pt" %}{% assign casos = site.projetos | sort: "ordem" %}{% else %}{% assign casos = site.projects | sort: "ordem" %}{% endif %}
 {% assign seguinte = casos[0] %}
 {% for c in casos %}{% if c.url == page.url %}{% if forloop.last == false %}{% assign seguinte = casos[forloop.index] %}{% endif %}{% endif %}{% endfor %}
 <article>
   <div class="faixa-amarela">
     <header class="caso-topo wrap">
-      <a class="voltar" href="{{ '/portfolio/' | relative_url }}">All work</a>
+      <a class="voltar" href="{{ t.url_trabalho | relative_url }}">{{ t.todo_trabalho }}</a>
       <h1>{{ page.title }}</h1>
       {% if page.resumo %}<p class="subtitulo">{{ page.resumo }}</p>{% endif %}
     </header>
@@ -16,13 +17,13 @@ layout: default
   <figure class="wrap" style="margin-block: 0 3rem"><img src="{{ page.imagem | relative_url }}" alt="{{ page.title }}"></figure>
   {% endif %}
   {% if page.fiz_lista or page.destaque %}
-  <section class="wrap caso-resumo" aria-label="At a glance">
+  <section class="wrap caso-resumo" aria-label="{{ t.resumo_caso }}">
     {% if page.fiz_lista %}<div class="caso-resumo-fiz">
-      <h2>What I did</h2>
+      <h2>{{ t.o_que_fiz }}</h2>
       <ul>{% for x in page.fiz_lista %}<li>{{ x }}</li>{% endfor %}</ul>
     </div>{% endif %}
     {% if page.destaque %}<div class="caso-resumo-resultado">
-      <h2>The result</h2>
+      <h2>{{ t.resultado }}</h2>
       {% if page.numeros %}<dl>{% for x in page.numeros %}<div><dt class="valor">{{ x.valor }}</dt><dd class="legenda">{{ x.legenda }}</dd></div>{% endfor %}</dl>
       {% else %}<p class="valor">{{ page.destaque.valor }}</p>
       <p class="legenda">{{ page.destaque.legenda }}</p>{% endif %}
@@ -31,12 +32,12 @@ layout: default
   {% endif %}
   <div class="wrap">
     <div class="texto caso">{{ content }}</div>
-    {% if page.link and page.link != "" %}<p style="margin-bottom: 4rem"><a class="btn" href="{{ page.link }}">See the published work</a></p>{% endif %}
+    {% if page.link and page.link != "" %}<p style="margin-bottom: 4rem"><a class="btn" href="{{ page.link }}">{{ t.ver_publicado }}</a></p>{% endif %}
   </div>
   {% if seguinte.url != page.url %}
   <div class="faixa-pessego">
     <section class="caso-seguinte wrap">
-      <p class="caso-seguinte-rotulo">Next case study</p>
+      <p class="caso-seguinte-rotulo">{{ t.caso_seguinte }}</p>
       <ol class="casos">{% include caso-item.html p=seguinte %}</ol>
     </section>
   </div>

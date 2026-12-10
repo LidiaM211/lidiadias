@@ -1,0 +1,76 @@
+---
+layout: default
+title: Sobre mim
+permalink: /pt/about/
+description: "Sobre Lídia Dias, estratega de conteúdo B2B: o percurso, aquilo em que acredita, as competências que traz e o que dizem as pessoas com quem trabalhou."
+---
+{% assign cv = site.data.cv_pt %}
+
+<section class="pagina-topo sobre-topo wrap">
+  <h1>Olá, sou a Lídia.</h1>
+  <div class="sobre-abertura">
+    {% for linha in cv.abertura %}<p>{{ linha }}</p>{% endfor %}
+  </div>
+  <div class="botoes">
+    <a class="btn btn-principal" href="{{ '/assets/cv.pdf' | relative_url }}" hreflang="en">Descarregar CV (PDF, em inglês)</a>
+    <a class="btn" href="{{ '/pt/portfolio/' | relative_url }}">Ver o trabalho</a>
+  </div>
+</section>
+
+<div class="faixa-amarela">
+  <section class="seccao wrap">
+    <div class="seccao-cabeca"><h2>Percurso</h2></div>
+    <ol class="percurso">
+      {% for e in cv.percurso %}
+      <li>
+        <p class="percurso-datas">{{ e.datas }}</p>
+        <div class="capitulo">
+          <h3>{{ e.empresa }}</h3>
+          <p class="capitulo-cargo">{{ e.cargo }}</p>
+          <p>{{ e.historia }}</p>
+        </div>
+      </li>
+      {% endfor %}
+    </ol>
+  </section>
+</div>
+
+<section class="seccao wrap">
+  <div class="seccao-cabeca"><h2>Aquilo em que acredito</h2></div>
+  <div class="crencas">
+    {% for c in cv.crencas %}
+    <div class="crenca">
+      <h3>{{ c.titulo }}</h3>
+      <p>{{ c.texto }}</p>
+    </div>
+    {% endfor %}
+  </div>
+</section>
+
+<div class="faixa-pessego">
+  <section class="seccao wrap">
+    <div class="seccao-cabeca"><h2>O que trago</h2></div>
+    <div class="competencias">
+      {% for c in cv.competencias %}
+      <div class="competencia">
+        <h3>{{ c.area }}</h3>
+        <ul>{% for x in c.lista %}<li>{{ x }}</li>{% endfor %}</ul>
+      </div>
+      {% endfor %}
+    </div>
+  </section>
+</div>
+
+<div class="recomendacoes">
+  <section class="seccao wrap">
+    <div class="seccao-cabeca"><h2>O que dizem de mim</h2></div>
+    <div class="citacoes">
+      {% for r in cv.recomendacoes %}
+      <figure class="citacao">
+        <blockquote lang="en">{{ r.texto }}</blockquote>
+        <figcaption><span class="citacao-nome">{{ r.nome }}</span>{{ r.cargo }}</figcaption>
+      </figure>
+      {% endfor %}
+    </div>
+  </section>
+</div>
