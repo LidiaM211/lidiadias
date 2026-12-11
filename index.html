@@ -1,6 +1,6 @@
 ---
 layout: default
-description: "Lídia Dias is a B2B content strategist helping tech brands sound less like a chatbot and more like someone worth listening to."
+description: "Lídia Dias is a B2B content strategist helping brands sound less like a chatbot and more like someone worth listening to."
 ---
 <section class="abertura wrap">
   <h1>{{ site.frase }}</h1>
@@ -11,7 +11,33 @@ description: "Lídia Dias is a B2B content strategist helping tech brands sound 
   </div>
 </section>
 
-<div class="faixa-amarela">
+<div class="faixa-ameixa">
+  <section class="seccao wrap servicos" aria-labelledby="servicos-titulo">
+    <p class="selo">Services · B2B content</p>
+    <div class="seccao-cabeca"><h2 id="servicos-titulo">What I can do <span class="destaque">for you.</span></h2></div>
+    <p class="seccao-intro">Strategy, words and content for brands that have something worth saying.</p>
+    <ul class="servicos-lista">
+      <li class="servico">
+        <span class="servico-icone"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 3v4M17 5h4M5 17v4M3 19h4"/></svg></span>
+        <h3>Positioning and messaging</h3>
+        <p>I find what sets you apart and turn it into a message your buyers get the first time.</p>
+        <a class="servico-link" href="mailto:{{ site.email }}?subject=Quote%20request%3A%20Positioning%20and%20messaging">Request a quote <span aria-hidden="true">→</span></a>
+      </li>
+      <li class="servico">
+        <span class="servico-icone"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 3a2.8 2.8 0 0 1 4 4L7.5 20.5 2 22l1.5-5.5z"/><path d="M15 5l4 4"/></svg></span>
+        <h3>Content strategy and SEO</h3>
+        <p>A plan built on what your buyers search for and ask about, then content that ranks and gets read.</p>
+        <a class="servico-link" href="mailto:{{ site.email }}?subject=Quote%20request%3A%20Content%20strategy%20and%20SEO">Request a quote <span aria-hidden="true">→</span></a>
+      </li>
+      <li class="servico">
+        <span class="servico-icone"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11v3a1 1 0 0 0 1 1h3l8 5V5L7 10H4a1 1 0 0 0-1 1z"/><path d="M7 15l1.5 5h3L10 16.5"/><path d="M19 9a4 4 0 0 1 0 6"/></svg></span>
+        <h3>LinkedIn and newsletters</h3>
+        <p>Posts and newsletters in your founder’s voice, so your expertise reaches the people who buy.</p>
+        <a class="servico-link" href="mailto:{{ site.email }}?subject=Quote%20request%3A%20LinkedIn%20and%20newsletters">Request a quote <span aria-hidden="true">→</span></a>
+      </li>
+    </ul>
+  </section>
+</div>
   <section class="seccao wrap">
     <div class="seccao-cabeca">
       <h2>Selected work</h2>
@@ -23,14 +49,15 @@ description: "Lídia Dias is a B2B content strategist helping tech brands sound 
       {% for p in projetos limit: 4 %}{% include caso-item.html p=p %}{% endfor %}
     </ol>
   </section>
-</div>
 
+<div class="faixa-amarela">
 <section class="seccao wrap">
   <div class="seccao-cabeca">
-    <h2>From the blog</h2>
+    <h2>Recent writing</h2>
     <a href="{{ '/blog/' | relative_url }}">Read all posts</a>
   </div>
   <ol class="posts">
     {% for post in site.posts limit: 3 %}{% include post-item.html post=post %}{% endfor %}
   </ol>
 </section>
+</div>

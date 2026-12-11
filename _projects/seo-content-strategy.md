@@ -1,5 +1,5 @@
 ---
-title: "Content strategy and topic clusters"
+title: "Content strategy"
 resumo: "Four topic clusters that made a highly technical product rank in search and make sense to business buyers."
 cliente: "Identity verification startup"
 tipo: "SEO content strategy"

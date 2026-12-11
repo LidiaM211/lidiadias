@@ -1,16 +1,17 @@
 ---
 title: "Positioning, buyer personas and content distribution"
-resumo: "Taking the Portuguese member firm of a Big Four from largely absent in the AI conversation to a visible voice and a steady source of leads, in six months."
+resumo: "A Big Four firm in Portugal was missing from the AI conversation. Six months later, it had a voice people noticed, and inbound leads were coming in through digital channels."
 cliente: "Portuguese member firm of a Big Four"
 tipo: "Positioning and distribution"
 year: 2026
 ordem: 1
 fiz: "Built the buyer personas and messaging, and ran paid LinkedIn distribution."
 fiz_lista:
-  - "Defined three buyer personas by AI maturity, from partner interviews and market research"
-  - "Built the messaging around each persona's main fear"
-  - "Produced around 20 pieces, writing on the partners' behalf so they only had to review"
-  - "Ran paid LinkedIn campaigns with the digital agency and tracked KPIs across channels"
+  - "Ran audience research through partner interviews, Ipsos studies and market research"
+  - "Defined buyer personas by goals, type of enterprise and AI maturity"
+  - "Built a messaging framework with one dominant message per stage"
+  - "Produced around 20 pieces of content, adapting global research to the Portuguese market"
+  - "Planned distribution and ran awareness and lead generation campaigns"
 destaque:
   valor: "300K+"
   legenda: "impressions in six months"
@@ -27,9 +28,9 @@ link: ""
 
 ## Context
 
-When I joined the Portuguese member firm of a Big Four in January 2026, the firm had no defined AI offering and had said little about AI in a year and a half. Leadership was worried that it was being left behind.
+When I joined the Portuguese member firm of a Big Four, the firm had no defined AI offering and had said little about AI. Leadership was worried that it was being left behind.
 
-The end goal was lead generation, but first potential clients needed to see the firm as a credible option for their AI projects. I owned audience research, messaging, content and distribution, working closely with the Head of AI and my direct manager.
+The end goal was lead generation. But first, the firm needed a reputation for delivering real value on AI projects. To get there, I started with audience research to understand what decision-makers actually cared about and what they were tired of hearing. That shaped a messaging framework that kept every piece of content focused on the same few ideas, in a voice that sounded like the firm's experts. Finally, I designed the content and distribution plan so those ideas reached the right people, in the right places, often enough to stick.
 
 ## The challenge
 
@@ -43,8 +44,8 @@ Other Big Four firms were already vocal about AI and positioning themselves as l
 ## Strategy
 
 1. **Positioning before lead generation.** Build credibility first, instead of spending budget on cold audiences.
-2. **Personas by AI maturity**, from partner interviews, Ipsos studies and market research: regulated enterprises, mid-market industry and mid-market TMT.
-3. **One dominant pain per stage.** Messaging built around each persona’s main fear, to cut through generic AI messaging.
+2. **Personas built by goals, type of enterprise and maturity**, from partner interviews, Ipsos studies and market research.
+3. **One dominant message per stage.** Messaging built around each persona’s profile, to cut through generic AI messaging.
 4. **A clear role per channel.** LinkedIn for reach, email for nurturing, the website for both. Most of the budget went to paid LinkedIn.
 
 ## Execution

@@ -1,12 +1,16 @@
-<!DOCTYPE html>
-<html lang="{{ site.lang }}">
+{% if page.lang == "pt-PT" %}{% assign pt = true %}{% assign raiz = "/pt" %}{% assign outro_url = page.url | remove_first: "/pt" %}{% else %}{% assign pt = false %}{% assign raiz = "" %}{% assign pt_url = "/pt" | append: page.url %}{% assign outro_url = nil %}{% for x in site.pages %}{% if x.url == pt_url %}{% assign outro_url = pt_url %}{% endif %}{% endfor %}{% endif %}<!DOCTYPE html>
+<html lang="{{ page.lang | default: site.lang }}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{% if page.title %}{{ page.title | strip_html | escape }} | Lídia Dias{% else %}Lídia Dias | B2B content strategy for tech brands{% endif %}</title>
+  <title>{% if page.titulo_head %}{{ page.titulo_head }}{% elsif page.title %}{{ page.title | strip_html | escape }} | Lídia Dias{% else %}Lídia Dias | B2B content strategy for tech brands{% endif %}</title>
   {% assign descricao = page.description | default: page.resumo | default: page.excerpt | strip_html | strip | truncate: 160 | default: site.description | escape %}
   <meta name="description" content="{{ descricao }}">
   <link rel="canonical" href="{{ page.url | absolute_url }}">
+  {% if outro_url %}{% if pt %}{% assign url_en = outro_url %}{% assign url_pt = page.url %}{% else %}{% assign url_en = page.url %}{% assign url_pt = outro_url %}{% endif %}
+  <link rel="alternate" hreflang="en" href="{{ url_en | absolute_url }}">
+  <link rel="alternate" hreflang="pt-PT" href="{{ url_pt | absolute_url }}">
+  <link rel="alternate" hreflang="x-default" href="{{ url_en | absolute_url }}">{% endif %}
 
   <!-- Ícone do separador -->
   <link rel="icon" href="{{ '/favicon.ico' | relative_url }}" sizes="48x48">
@@ -16,14 +20,15 @@
 
   <!-- Pré-visualização ao partilhar o link (LinkedIn, WhatsApp, X, etc.) -->
   <meta property="og:site_name" content="Lídia Dias">
+  <meta property="og:locale" content="{% if pt %}pt_PT{% else %}en_US{% endif %}">
   <meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
-  <meta property="og:title" content="{% if page.title %}{{ page.title | escape }}{% else %}Lídia Dias | B2B content strategy for tech brands{% endif %}">
+  <meta property="og:title" content="{% if page.titulo_head %}{{ page.titulo_head }}{% elsif page.title %}{{ page.title | escape }}{% else %}Lídia Dias | B2B content strategy for tech brands{% endif %}">
   <meta property="og:description" content="{{ descricao }}">
   <meta property="og:url" content="{{ page.url | absolute_url }}">
   <meta property="og:image" content="{{ page.imagem | default: '/assets/og-image.png' | absolute_url }}">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Lídia Dias: If it’s complicated, I’ll make it clear.">
+  <meta property="og:image:alt" content="{% if pt %}Lídia Dias: Se é complicado, eu descomplico.{% else %}Lídia Dias: If it’s complicated, I’ll make it clear.{% endif %}">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -31,17 +36,22 @@
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
 </head>
 <body>
-  <a class="saltar" href="#conteudo">Skip to content</a>
+  <a class="saltar" href="#conteudo">{% if pt %}Saltar para o conteúdo{% else %}Skip to content{% endif %}</a>
   {% assign p = page.url %}
   <div class="{{ page.topo_classe }}">
     <header class="topo wrap">
-      <a class="assinatura" href="{{ '/' | relative_url }}">{{ site.title }}</a>
-      <nav aria-label="Main">
-        <a href="{{ '/blog/' | relative_url }}"{% if p contains '/blog' %} aria-current="page"{% endif %}>Blog</a>
-        <a href="{{ '/portfolio/' | relative_url }}"{% if p contains '/portfolio' %} aria-current="page"{% endif %}>Work</a>
-        <a href="{{ '/about/' | relative_url }}"{% if p contains '/about' %} aria-current="page"{% endif %}>About Me</a>
-        <a href="mailto:{{ site.email }}">Contact</a>
-      </nav>
+      <a class="assinatura" href="{{ raiz | append: '/' | relative_url }}">{{ site.title }}</a>
+      <div class="topo-direita">
+        <nav aria-label="{% if pt %}Principal{% else %}Main{% endif %}">
+          <a href="{{ raiz | append: '/blog/' | relative_url }}"{% if p contains '/blog' %} aria-current="page"{% endif %}>Blog</a>
+          <a href="{{ raiz | append: '/portfolio/' | relative_url }}"{% if p contains '/portfolio' %} aria-current="page"{% endif %}>{% if pt %}Projetos{% else %}Work{% endif %}</a>
+          <a href="{{ raiz | append: '/about/' | relative_url }}"{% if p contains '/about' %} aria-current="page"{% endif %}>{% if pt %}Sobre mim{% else %}About Me{% endif %}</a>
+          <a href="mailto:{{ site.email }}">{% if pt %}Contacto{% else %}Contact{% endif %}</a>
+        </nav>
+        <p class="idiomas" aria-label="{% if pt %}Idioma{% else %}Language{% endif %}">
+          {% if pt %}<a href="{{ outro_url | relative_url }}" lang="en" hreflang="en">EN</a><span aria-hidden="true">|</span><span class="idioma-atual" lang="pt-PT">PT</span>{% else %}<span class="idioma-atual" lang="en">EN</span><span aria-hidden="true">|</span><a href="{{ outro_url | default: '/pt/' | relative_url }}" lang="pt-PT" hreflang="pt-PT">PT</a>{% endif %}
+        </p>
+      </div>
     </header>
   </div>
 
@@ -52,10 +62,10 @@
   <footer class="rodape">
     <div class="rodape-faixa"></div>
     <div class="rodape-corpo wrap">
-      <p class="convite">Got a product that’s hard to explain?<br>Let’s make it clear.</p>
+      <p class="convite">{% if pt %}Tens um produto difícil de explicar?<br>Vamos descomplicar.{% else %}Got a product that’s hard to explain?<br>Let’s make it clear.{% endif %}</p>
       <a class="rodape-email" href="mailto:{{ site.email }}">{{ site.email }}</a>
-      {% if site.linkedin != "" %}<p class="rodape-links"><a href="{{ site.linkedin }}">Connect on LinkedIn</a></p>{% endif %}
-      <p class="copyright">© {{ 'now' | date: '%Y' }} Lídia Dias. All rights reserved.</p>
+      {% if site.linkedin != "" %}<p class="rodape-links"><a href="{{ site.linkedin }}">{% if pt %}Falamos no LinkedIn?{% else %}Connect on LinkedIn{% endif %}</a></p>{% endif %}
+      <p class="copyright">© {{ 'now' | date: '%Y' }} Lídia Dias. {% if pt %}Todos os direitos reservados.{% else %}All rights reserved.{% endif %}</p>
     </div>
   </footer>
 </body>

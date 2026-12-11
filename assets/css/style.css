@@ -58,6 +58,13 @@ h1, h2, h3 { font-family: var(--titulo); margin: 0; }
 .faixa-amarela .topo nav a { color: #4A2E3C; }
 .faixa-amarela .topo nav a:hover, .faixa-amarela a:hover { color: var(--ameixa); }
 .topo nav a[aria-current="page"] { color: var(--ameixa); text-decoration: underline; text-decoration-color: var(--papoila); text-decoration-thickness: 2px; }
+/* Seletor de idioma EN | PT */
+.topo-direita { display: flex; flex-wrap: wrap; align-items: center; gap: 0 1.5rem; }
+.idiomas { display: flex; align-items: center; gap: .35rem; margin: 0; font-size: .875rem; font-weight: 600; color: var(--grafite); }
+.idiomas a { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; min-width: 44px; color: var(--grafite); text-decoration: none; }
+.idiomas a:hover { color: var(--ameixa); text-decoration: underline; }
+.idioma-atual { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; min-width: 44px; color: var(--ameixa); }
+.faixa-amarela .idiomas, .faixa-amarela .idiomas a { color: #4A2E3C; }
 
 /* ── Botões ── */
 .botoes { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 2.5rem; }
@@ -253,3 +260,28 @@ li:nth-child(4n+4) > a .ponto { background: var(--papoila); }
 @media (max-width: 760px) {
   .faixa-amarela .percurso-datas { border-left-color: rgba(28, 13, 22, .25); }
 }
+
+/* ── Serviços (faixa ameixa na Home, a seguir aos projetos; mesmo fundo das recomendações e do rodapé) ── */
+.faixa-ameixa { background: var(--ameixa); color: var(--creme); }
+.selo { display: inline-block; margin-bottom: 1.25rem; border: 1.5px solid rgba(255, 249, 244, .6); border-radius: 999px; padding: .3rem .9rem; font-size: .8125rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--creme); }
+.destaque { color: var(--choque); text-shadow: 0 0 28px rgba(255, 42, 133, .45); }
+.faixa-ameixa .seccao-intro { color: rgba(255, 249, 244, .78); }
+.faixa-ameixa .servico { color: var(--ameixa); }
+.servicos-lista { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(17rem, 100%), 1fr)); gap: 1rem; }
+.servico { display: flex; flex-direction: column; background: #fff; border-radius: 20px; padding: 1.75rem; transition: transform .15s ease; }
+.servico:hover { transform: translateY(-2px); }
+.servico-icone { display: inline-flex; align-items: center; justify-content: center; width: 52px; height: 52px; border-radius: 14px; background: var(--ameixa); color: var(--ouro); }
+.servico h3 { margin-top: 1.25rem; font-weight: 700; font-size: 1.5rem; line-height: 1.2; letter-spacing: -0.01em; }
+.servico p { margin-top: .75rem; font-size: .9375rem; color: var(--grafite); }
+.servico-link { margin-top: auto; padding-top: 1.25rem; display: inline-flex; align-items: center; gap: .4rem; min-height: 44px; font-weight: 600; color: var(--papoila-texto); text-decoration: none; }
+.servico-link span { transition: transform .15s ease; }
+.servico-link:hover { color: var(--papoila-texto); text-decoration: underline; }
+.servico-link:hover span { transform: translateX(3px); }
+@media (prefers-reduced-motion: reduce) {
+  .servico, .servico-link span { transition: none; }
+}
+
+/* Cartões dos casos sobre fundo claro: contorno igual ao dos posts */
+.caso-cartao { border: 1.5px solid var(--linha); }
+.caso-cartao:hover { border-color: var(--ameixa); }
+.faixa-amarela .caso-cartao { border-color: transparent; }
