@@ -26,13 +26,13 @@ description: "Lídia Dias is a B2B content strategist helping brands sound less 
       <li class="servico">
         <span class="servico-icone"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 3a2.8 2.8 0 0 1 4 4L7.5 20.5 2 22l1.5-5.5z"/><path d="M15 5l4 4"/></svg></span>
         <h3>Content strategy and SEO</h3>
-        <p>A plan built on what your buyers search for and ask about, then content that ranks and gets read.</p>
+        <p>A plan built on what your customers search for and ask about, with content that both LLMs and people read.</p>
         <a class="servico-link" href="mailto:{{ site.email }}?subject=Quote%20request%3A%20Content%20strategy%20and%20SEO">Request a quote <span aria-hidden="true">→</span></a>
       </li>
       <li class="servico">
         <span class="servico-icone"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11v3a1 1 0 0 0 1 1h3l8 5V5L7 10H4a1 1 0 0 0-1 1z"/><path d="M7 15l1.5 5h3L10 16.5"/><path d="M19 9a4 4 0 0 1 0 6"/></svg></span>
         <h3>LinkedIn and newsletters</h3>
-        <p>Posts and newsletters in your founder’s voice, so your expertise reaches the people who buy.</p>
+        <p>LinkedIn posts and newsletters written in your voice. What you know, reaching the people who decide to buy.</p>
         <a class="servico-link" href="mailto:{{ site.email }}?subject=Quote%20request%3A%20LinkedIn%20and%20newsletters">Request a quote <span aria-hidden="true">→</span></a>
       </li>
     </ul>
@@ -43,7 +43,7 @@ description: "Lídia Dias is a B2B content strategist helping brands sound less 
       <h2>Selected work</h2>
       <a href="{{ '/portfolio/' | relative_url }}">See all work</a>
     </div>
-    <p class="seccao-intro">Strategy, positioning and content for tech and B2B brands.</p>
+    <p class="seccao-intro">Strategy, positioning and content for B2B brands.</p>
     <ol class="casos">
       {% assign projetos = site.projects | sort: "ordem" %}
       {% for p in projetos limit: 4 %}{% include caso-item.html p=p %}{% endfor %}

@@ -1,5 +1,5 @@
 ---
-title: "AI content system creation"
+title: "An AI content system"
 resumo: "A knowledge base in Claude Projects that cut the time from first draft to final approval from weeks to days."
 cliente: "Portuguese member firm of a Big Four"
 tipo: "AI content workflow"
@@ -11,8 +11,8 @@ fiz_lista:
   - "Designed a four-step workflow: AI first draft, my edit, compliance check, approval"
   - "Moved compliance checks before formal review, so fewer issues come back"
 destaque:
-  valor: "1"
-  legenda: "AI system to streamline content creation and review"
+  valor: "Days"
+  legenda: "from first draft to approval, instead of 2–3 weeks"
 numeros:
   - valor: "2–3 weeks"
     legenda: "from first draft to final approval, before"

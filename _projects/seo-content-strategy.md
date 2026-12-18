@@ -32,7 +32,7 @@ The company works in a highly technical field. Topics such as liveness detection
 
 ## Strategy
 
-I built the content strategy around topic clusters, both to build search authority and to guide potential customers through the content funnel, from first questions to product-level interest. I selected clusters based on search volume, relevance to the product, and the questions our personas were asking. This led to four clusters:
+I built the content strategy around topic clusters, each with a pillar article and several supporting articles around it, both to build search authority and to guide potential customers through the content funnel, from first questions to product-level interest. I selected clusters based on search volume, relevance to the product, and the questions our personas were asking. This led to four clusters:
 
 - Identity verification
 - Authentication
@@ -45,7 +45,7 @@ I built the content strategy around topic clusters, both to build search authori
 
 **Accuracy through collaboration.** I worked with the sales and product teams so the content was technically accurate and addressed the questions potential customers were actually asking.
 
-**Quarterly content audits.** Every quarter, I reviewed the content for traffic, search intent and outdated information:
+**Quarterly content audits.** Every quarter, I reviewed the content for traffic drops, mismatches with what people were searching for, and outdated information:
 
 - **Top-performing articles:** I checked whether anything needed updating or could be improved, to protect and build on their rankings.
 - **Low-performing articles:** I weighed the pros and cons of updating them, merging them with other articles, or removing them.

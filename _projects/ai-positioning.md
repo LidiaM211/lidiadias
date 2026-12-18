@@ -20,8 +20,8 @@ numeros:
     legenda: "impressions across channels"
   - valor: "100+"
     legenda: "leads from LinkedIn lead gen forms"
-  - valor: "20,000+"
-    legenda: "followers for the firm’s LinkedIn newsletter on AI"
+  - valor: "20,000"
+    legenda: "LinkedIn subscribers to the firm’s AI newsletter"
 imagem: ""
 link: ""
 ---
