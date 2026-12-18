@@ -4,7 +4,7 @@ sitemap: false
 ---
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-{%- for p in site.pages %}{% if p.sitemap != false and p.url contains "/" %}{% assign fim = p.url | slice: -1, 1 %}{% if fim == "/" %}
+{%- for p in site.pages %}{% if p.sitemap != false and p.permalink or p.url == "/" %}{% if p.sitemap != false %}
   <url><loc>{{ p.url | absolute_url }}</loc></url>
 {%- endif %}{% endif %}{% endfor %}
 {%- for p in site.projects %}
