@@ -43,7 +43,6 @@
       <a class="assinatura" href="{{ raiz | append: '/' | relative_url }}">{{ site.title }}</a>
       <div class="topo-direita">
         <nav aria-label="{% if pt %}Principal{% else %}Main{% endif %}">
-          <a href="{{ raiz | append: '/blog/' | relative_url }}"{% if p contains '/blog' %} aria-current="page"{% endif %}>Blog</a>
           <a href="{{ raiz | append: '/portfolio/' | relative_url }}"{% if p contains '/portfolio' %} aria-current="page"{% endif %}>{% if pt %}Projetos{% else %}Work{% endif %}</a>
           <a href="{{ raiz | append: '/about/' | relative_url }}"{% if p contains '/about' %} aria-current="page"{% endif %}>{% if pt %}Sobre mim{% else %}About Me{% endif %}</a>
           <a href="mailto:{{ site.email }}">{% if pt %}Contacto{% else %}Contact{% endif %}</a>

@@ -1,4 +1,5 @@
 ---
+published: false
 title: "The wrong 10,000 people"
 resumo: "Views measure how far content travels, not whether it reaches buyers. In niche B2B, count the right views."
 edicao: "#3"

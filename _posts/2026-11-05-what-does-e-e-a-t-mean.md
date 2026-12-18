@@ -1,4 +1,5 @@
 ---
+published: false
 title: "What does the E-⁠E-⁠A-⁠T framework mean?"
 resumo: "How Google decides whether to believe you, and why AI made it matter more."
 edicao: "#5"

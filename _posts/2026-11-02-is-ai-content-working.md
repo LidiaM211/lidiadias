@@ -1,4 +1,5 @@
 ---
+published: false
 title: "Is AI content working? What data says about marketing, search and audiences"
 resumo: "Almost every marketing team uses AI to produce content, but only a minority sees better results. The deeper change is in how people discover brands."
 edicao: "#4"

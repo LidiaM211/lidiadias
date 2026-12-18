@@ -7,7 +7,7 @@ description: "Lídia Martiniano Dias is a B2B content strategist helping brands 
   <p class="subtitulo">{{ site.bio }}</p>
   <div class="botoes">
     <a class="btn btn-principal" href="{{ '/portfolio/' | relative_url }}">See the work</a>
-    <a class="btn" href="{{ '/blog/' | relative_url }}">Read the blog</a>
+    <a class="btn" href="{{ '/about/' | relative_url }}">About me</a>
   </div>
 </section>
 
@@ -49,15 +49,3 @@ description: "Lídia Martiniano Dias is a B2B content strategist helping brands 
       {% for p in projetos limit: 4 %}{% include caso-item.html p=p %}{% endfor %}
     </ol>
   </section>
-
-<div class="faixa-amarela">
-<section class="seccao wrap">
-  <div class="seccao-cabeca">
-    <h2>Recent writing</h2>
-    <a href="{{ '/blog/' | relative_url }}">Read all posts</a>
-  </div>
-  <ol class="posts">
-    {% for post in site.posts limit: 3 %}{% include post-item.html post=post %}{% endfor %}
-  </ol>
-</section>
-</div>

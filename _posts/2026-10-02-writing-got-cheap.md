@@ -1,4 +1,5 @@
 ---
+published: false
 title: "Writing got cheap, being read got expensive"
 resumo: "Writing became almost free and being found got much harder. What lost its value, what became scarce, and what I do differently now."
 edicao: "#2"
