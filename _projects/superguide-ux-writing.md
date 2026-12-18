@@ -16,8 +16,6 @@ destaque:
 numeros:
   - valor: "2,000+"
     legenda: "cards written for the Porto launch"
-  - valor: "Solo"
-    legenda: "freelance project"
 imagem: ""
 link: ""
 ---
@@ -49,5 +47,3 @@ Each card was written to be easy for guides to pick when building their recommen
 ## Results
 
 {% include numeros.html %}
-
-**Full coverage at launch.** The cards covered the app’s full range of experience categories in Porto.
