@@ -60,9 +60,9 @@ There is a generational effect, though. In the Australian YouGov survey, Gen Z a
 
 ### The Coca-Cola case
 
-Coca-Cola released AI-generated holiday ads in 2024 and did so again in 2025, [despite the criticism](https://www.nbcwashington.com/news/national-international/coca-cola-ai-generated-holiday-ad-backlash/4011268/). The social media reaction centred on the loss of human warmth and the impact on creative work.
+Coca-Cola released AI-generated holiday ads in 2024 and did so again in 2025, [despite the criticism](https://www.nbcwashington.com/news/national-international/coca-cola-ai-generated-holiday-ad-backlash/4011268/). The social media reaction centered on the loss of human warmth and the impact on creative work.
 
-Coca-Cola’s head of generative AI, Pratik Thakar, said human storytellers had guided the direction to keep the story authentic and emotionally resonant, but the comments said otherwise. Viewers called the films forgettable and soulless, and even those who conceded the visuals had improved said they missed ads that made them tear up. Artists and animators argued the campaign devalued creative labour and the tradition of holiday storytelling.
+Coca-Cola’s head of generative AI, Pratik Thakar, said human storytellers had guided the direction to keep the story authentic and emotionally resonant, but the comments said otherwise. Viewers called the films forgettable and soulless, and even those who conceded the visuals had improved said they missed ads that made them tear up. Artists and animators argued the campaign devalued creative labor and the tradition of holiday storytelling.
 
 ## How brands are responding
 

@@ -24,7 +24,7 @@ The dictionary noticed too. Merriam-Webster's [2025 Word of the Year was <i>slop
 
 While everyone was busy producing more, Google started answering questions in a different way. What used to be a full page of possible answers, split into paid and organic results, with the highest-bidding ads and the most relevant organic content at the top, is now a neat AI summary that appears before you see anything else. Convenient for you. Less convenient for whoever wrote the pages it learned from.
 
-Pew Research Center [tracked the actual browsing behaviour](https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/) of 900 US adults across nearly 69,000 Google searches. When an AI summary appeared, people clicked on a regular search result in 8% of visits. Without one, 15%. They clicked on the links <i>inside</i> the summary just 1% of the time. And they were more likely to simply stop browsing altogether: 26% of the time, versus 16%. Ahrefs looked at it from the publisher's side. In [its December 2025 update](https://ahrefs.com/blog/ai-overviews-reduce-clicks-update), the presence of an AI Overview correlated with a 58% lower click-through rate for the page ranked <i>first</i>.
+Pew Research Center [tracked the actual browsing behavior](https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/) of 900 US adults across nearly 69,000 Google searches. When an AI summary appeared, people clicked on a regular search result in 8% of visits. Without one, 15%. They clicked on the links <i>inside</i> the summary just 1% of the time. And they were more likely to simply stop browsing altogether: 26% of the time, versus 16%. Ahrefs looked at it from the publisher's side. In [its December 2025 update](https://ahrefs.com/blog/ai-overviews-reduce-clicks-update), the presence of an AI Overview correlated with a 58% lower click-through rate for the page ranked <i>first</i>.
 
 So here's the situation: there's more content available than ever, but fewer people are clicking on any of it. You don't need an economics degree to know what happens to the price of something when supply goes up and demand goes down.
 
@@ -34,7 +34,7 @@ Let me be specific, because "AI changed content" is the kind of sentence that fi
 
 What lost its value is the competent explainer. The "What is X?" blog post and the "10 tips for Y" listicle. The content every content writer had in their toolkit and that, well built and with solid keyword research behind it, would bring traffic to the website and keep the analysts happy by hitting the traffic goals.
 
-This kind of content lost value not because it was bad (a lot of it was actually genuinely useful), but because it doesn’t need human intervention anymore: a machine can write it, and another machine can summarise it before anyone visits your site to read it. If your content can be accurately compressed into a 67-word answer box, the answer box will happily do that for you, and keep the reader.
+This kind of content lost value not because it was bad (a lot of it was actually genuinely useful), but because it doesn’t need human intervention anymore: a machine can write it, and another machine can summarize it before anyone visits your site to read it. If your content can be accurately compressed into a 67-word answer box, the answer box will happily do that for you, and keep the reader.
 
 That’s the truth: the content most exposed to AI is exactly the content most of us were trained to make.
 
@@ -44,7 +44,7 @@ When something becomes abundant, the things it can't produce become valuable, an
 
 It can't produce your point of view. A language model is, very roughly, a machine for predicting the most likely next word. It is built for the average. A brand voice is, by definition, a deliberate refusal to sound average. Most of the hard work on tone of voice isn’t choosing what to say, but how to sound different from anyone else. Machines can't create an original POV, because they're trained on the average.
 
-It can't produce first-hand experience. When I started an AI newsletter at the Portuguese member firm of a Big Four, the irony wasn't lost on me. Summarising global AI research is precisely the kind of task a tool could do. What made the newsletter worth opening was everything around the summary: translating global data into what it meant for a Portuguese business, and having local experts put their names to each edition. The research was the raw material, but building relevance was the product.
+It can't produce first-hand experience. When I started an AI newsletter at the Portuguese member firm of a Big Four, the irony wasn't lost on me. Summarizing global AI research is precisely the kind of task a tool could do. What made the newsletter worth opening was everything around the summary: translating global data into what it meant for a Portuguese business, and having local experts put their names to each edition. The research was the raw material, but building relevance was the product.
 
 It can't produce trust. Audiences have noticed the difference. In a survey of 8,000 consumers across eight countries, Klaviyo and Datalily found that only 7% said visible AI-generated marketing made them trust a brand more, while 31% said it made them trust the brand less ([via eMarketer](https://www.emarketer.com/content/shoppers-aren-t-impressed-by-ai-generated-marketing)). Meanwhile, when AI answers and brand messaging contradict each other, a Skyword survey found most people don't believe either: 54% go looking for a third source ([via ContentGrip](https://www.contentgrip.com/skyword-ai-brand-trust-survey-2026/)). Trust isn't only built on your channels anymore, it’s built in the places people go to check you.
 
@@ -62,7 +62,7 @@ While trying to stay relevant, I’ve built my own set of rules. Five things, in
 
 1. **I stopped writing what the answer box already says.** I either go much deeper or I don't bother.
 2. **I start from what only we can say.** Our data, our experience, our opinion, our mistakes. If a competitor could publish the same piece by changing the logo, it's not worth it.
-3. **I treat voice as strategy.** It's the one thing that survives summarisation, because a summary of a distinctive voice is still recognisably <i>somebody</i>.
+3. **I treat voice as strategy.** It's the one thing that survives summarization, because a summary of a distinctive voice is still recognisably <i>somebody</i>.
 4. **I measure differently.** Citations, branded searches, the quality of who shows up, not just how many.
 5. **I use AI for the boring bits.** Research, first passes, restructuring, catching my typos at midnight. I'm not a purist: I just don't let it decide what I say.
 

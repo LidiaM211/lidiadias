@@ -8,7 +8,7 @@ One thing I set as a goal when creating this Substack was to bring more examples
 
 The internet is full of incredible DTC brand stories, but what about the underdogs? Sure, Nike, IKEA, Starbucks: they all have the means and the budget to take an insight and build an engaging story around it. But can we take that to a smaller scale? Of course we can.
 
-Social media, in particular, has been a great growth engine for these smaller brands. A TikTok account, a little bit of charisma, and a willingness to put yourself out there have been fuelling the growth of small brands. That was the case with Pleo.
+Social media, in particular, has been a great growth engine for these smaller brands. A TikTok account, a little bit of charisma, and a willingness to put yourself out there have been fueling the growth of small brands. That was the case with Pleo.
 
 Pleo was founded in 2015 in Copenhagen and has rapidly expanded since then, with offices now in London, Berlin, Stockholm, Madrid, Lisbon, Paris, Amsterdam and Chennai. Their product is expense management software, not exciting at all. But Pleo built a brand around how people deal with money at work: they talk about the role of finance teams in a company’s growth, and the time wasted managing company cards, receipts, reimbursements and accounting reconciliation, bringing people to their content because they work in finance or run a business, and not because they’re currently searching for an expense software.
 
