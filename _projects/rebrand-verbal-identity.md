@@ -11,10 +11,10 @@ fiz_lista:
   - "Defined the website navigation and wrote the copy"
   - "Coordinated the designer, leadership and website team with a shared tracker and checkpoint calls"
 destaque:
-  valor: "2min56s"
+  valor: "2:56 min"
   legenda: "average engagement time on the new website"
 numeros:
-  - valor: "2min56s"
+  - valor: "2:56 min"
     legenda: "average engagement time on the new website, a strong figure for a B2B site"
 imagem: ""
 link: ""

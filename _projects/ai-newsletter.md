@@ -1,6 +1,6 @@
 ---
 title: "Quarterly newsletter launch"
-resumo: "The newsletter has grown to 20,000 LinkedIn subscribers since launching before the firm had a defined AI offering."
+resumo: "An AI newsletter that launched before the firm had an AI offering, and has already reached 20,000 LinkedIn subscribers."
 cliente: "Portuguese member firm of a Big Four"
 tipo: "Newsletter"
 year: 2026
