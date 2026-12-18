@@ -8,7 +8,6 @@ ordem: 7
 fiz: "Localized TejoMed’s website, assessment and ads into European Portuguese, with keyword research behind the copy."
 fiz_lista:
   - "Localized the homepage, the membership page, a new service page and its medical assessment"
-  - "Researched Portuguese search terms so the copy used the words people actually type"
   - "Reviewed and localized ad copy for search and social campaigns"
   - "Flagged SEO issues in the blog that weren’t part of the brief"
 destaque:
